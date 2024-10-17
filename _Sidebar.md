@@ -1,3 +1,0 @@
-# music-thing
-
-## Tech Changelog
