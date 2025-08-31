@@ -4,7 +4,7 @@ Uses Certbot to generate the certificate.
 
 After running this command, create a TXT record in the hosted zone with the value certbot requires. Wait for propogation to complete then continue
 
-2. (run in WSL) cp -r /etc/letsencrypt/live/music.pendevx.com/ /mnt/c
+2. (run in WSL) `cp -r /etc/letsencrypt/live/music.pendevx.com/ /mnt/c`
 
 Copies the certificate and key to `C:\music.pendevx.com\`
 
